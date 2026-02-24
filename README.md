@@ -1,6 +1,6 @@
 # tabascii
 
-![Tabascii sauce](./tabascii.png)
+<img src="./tabascii.png" width="300" />
 
 Convert images and videos to ASCII art
 
