@@ -2,7 +2,7 @@
 
 <img src="./tabascii.png" width="300" />
 
-Convert images and videos to ASCII art
+Convert images and videos to ASCII art. Inspired by https://alexharri.com/blog/ascii-rendering
 
 ## Installation
 
