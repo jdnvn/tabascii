@@ -1,5 +1,7 @@
 # tabascii
 
+![Tabascii sauce](./tabascii.png)
+
 Convert images and videos to ASCII art
 
 ## Installation
