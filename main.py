@@ -16,10 +16,6 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-ASCII_CHARS = " .`'^\",:;!i|Il><~+_-?][}{1)(tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
-IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".gif", ".bmp", ".webp", ".tiff"}
-VIDEO_EXTENSIONS = {".mp4", ".mov", ".avi", ".mkv", ".webm"}
-
 # Global variables for worker processes (initialized via worker_init)
 _worker_font = None
 _worker_char_vectors = None
